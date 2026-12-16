@@ -1,2 +1,1 @@
-# iris-games-policies
-Privacy policies for Iris Games
+Copyright (c) 2026 Iris. All rights reserved.
